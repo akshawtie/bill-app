@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "event-bill-app",
+    "name": "Event Bill & Quote",
     "slug": "event-bill-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.eventbill.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +21,22 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Event Bill & Quote to access your photos to select firm logo and signature images."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Event Bill & Quote to save invoice images to your gallery.",
+          "savePhotosPermission": "Allow Event Bill & Quote to save invoice images to your gallery."
+        }
+      ]
+    ]
   }
 }

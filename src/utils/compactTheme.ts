@@ -1,0 +1,136 @@
+import { StyleSheet } from 'react-native';
+
+export const COLORS = {
+  bg: '#F4F5F7',
+  surface: '#FFFFFF',
+  ink: '#111827',
+  muted: '#4B5563',
+  border: '#D1D5DB',
+  primary: '#1E293B',
+  primaryText: '#FFFFFF',
+  accent: '#0F766E',
+  danger: '#B91C1C',
+  badgeQuote: '#E0F2FE',
+  badgeQuoteText: '#0369A1',
+  badgeInvoice: '#DCFCE7',
+  badgeInvoiceText: '#15803D',
+};
+
+export const compactStyles = StyleSheet.create({
+  screen: {
+    flex: 1,
+    backgroundColor: COLORS.bg,
+  },
+  scrollContent: {
+    padding: 8,
+    paddingBottom: 24,
+  },
+  card: {
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: 4,
+    padding: 8,
+    marginBottom: 8,
+  },
+  sectionTitle: {
+    fontSize: 11,
+    fontWeight: '700',
+    textTransform: 'uppercase',
+    letterSpacing: 0.5,
+    color: COLORS.primary,
+    marginBottom: 6,
+  },
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+  },
+  fieldWrap: {
+    marginBottom: 6,
+  },
+  label: {
+    fontSize: 11,
+    fontWeight: '600',
+    color: COLORS.muted,
+    marginBottom: 2,
+  },
+  input: {
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: 3,
+    paddingHorizontal: 8,
+    paddingVertical: 5,
+    fontSize: 12.5,
+    color: COLORS.ink,
+    minHeight: 32,
+  },
+  multilineInput: {
+    minHeight: 54,
+    textAlignVertical: 'top',
+  },
+  btnPrimary: {
+    backgroundColor: COLORS.primary,
+    paddingHorizontal: 10,
+    paddingVertical: 7,
+    borderRadius: 3,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  btnPrimaryText: {
+    color: COLORS.primaryText,
+    fontSize: 12,
+    fontWeight: '700',
+  },
+  btnOutline: {
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.primary,
+    paddingHorizontal: 9,
+    paddingVertical: 6,
+    borderRadius: 3,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  btnOutlineText: {
+    color: COLORS.primary,
+    fontSize: 11.5,
+    fontWeight: '700',
+  },
+  btnDanger: {
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.danger,
+    paddingHorizontal: 8,
+    paddingVertical: 5,
+    borderRadius: 3,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  btnDangerText: {
+    color: COLORS.danger,
+    fontSize: 11,
+    fontWeight: '700',
+  },
+  chip: {
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: 3,
+    paddingHorizontal: 7,
+    paddingVertical: 4,
+    backgroundColor: COLORS.surface,
+  },
+  chipActive: {
+    backgroundColor: COLORS.primary,
+    borderColor: COLORS.primary,
+  },
+  chipText: {
+    fontSize: 11,
+    fontWeight: '600',
+    color: COLORS.ink,
+  },
+  chipTextActive: {
+    color: COLORS.primaryText,
+  },
+});
